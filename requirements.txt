@@ -1,0 +1,10 @@
+# Versions checked on the author's computer for reloading the models and reading the results.
+# On Colab (31 Oct 2026) only TensorFlow 2.21.0 was recorded; the rest were Colab defaults plus "pip install wfdb".
+tensorflow==2.21.0
+keras==3.15.1
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.18.1
+scikit-learn==1.9.1
+wfdb==4.3.1
+h5py==3.14.0

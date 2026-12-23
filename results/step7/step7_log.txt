@@ -1,0 +1,97 @@
+started
+files wanted 43600 verified 43600 failed 0 seconds 303
+tensorflow 2.21.0 gpu [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+folds 1-9 records 19601 with no diagnostic statement 371
+loaded (19230, 1000, 12) seconds 49 | lead order checked on every record | fold 10 loaded: no
+train 17084 val 2146 positives in train {'NORM': 7596, 'MI': 4379, 'STTC': 4186, 'CD': 3907, 'HYP': 2119}
+global mean -0.000825254712253809 global sd 0.23222270607948303
+parameters on 12 leads 560901 on 1 lead 556677
+runs 85 already finished 0
+save and load proof passed
+{"run": "12leads_seed1", "leads": "12leads", "seed": 1, "epoch": 30, "train_loss": 0.17962, "val_loss": 0.32781, "macro_auc": 0.9232, "NORM": 0.9408, "MI": 0.9284, "STTC": 0.9212, "CD": 0.9267, "HYP": 0.899, "minutes": 2.48}
+{"run": "6limb_seed1", "leads": "6limb", "seed": 1, "epoch": 30, "train_loss": 0.26841, "val_loss": 0.33103, "macro_auc": 0.9005, "NORM": 0.9323, "MI": 0.9, "STTC": 0.9105, "CD": 0.9071, "HYP": 0.8525, "minutes": 2.19}
+{"run": "I_II_V2_seed1", "leads": "I_II_V2", "seed": 1, "epoch": 30, "train_loss": 0.21583, "val_loss": 0.32027, "macro_auc": 0.9135, "NORM": 0.9372, "MI": 0.9292, "STTC": 0.9136, "CD": 0.9265, "HYP": 0.8612, "minutes": 2.13}
+{"run": "I_II_V1_seed1", "leads": "I_II_V1", "seed": 1, "epoch": 30, "train_loss": 0.22535, "val_loss": 0.32331, "macro_auc": 0.9137, "NORM": 0.9346, "MI": 0.9224, "STTC": 0.9112, "CD": 0.9368, "HYP": 0.8637, "minutes": 2.09}
+{"run": "I_II_seed1", "leads": "I_II", "seed": 1, "epoch": 30, "train_loss": 0.26792, "val_loss": 0.33156, "macro_auc": 0.9012, "NORM": 0.9318, "MI": 0.9005, "STTC": 0.9052, "CD": 0.9119, "HYP": 0.8566, "minutes": 2.09}
+{"run": "I_seed1", "leads": "I", "seed": 1, "epoch": 30, "train_loss": 0.37234, "val_loss": 0.39708, "macro_auc": 0.837, "NORM": 0.8855, "MI": 0.7971, "STTC": 0.8751, "CD": 0.8285, "HYP": 0.799, "minutes": 2.05}
+{"run": "II_seed1", "leads": "II", "seed": 1, "epoch": 30, "train_loss": 0.33393, "val_loss": 0.36669, "macro_auc": 0.8659, "NORM": 0.9071, "MI": 0.8471, "STTC": 0.8806, "CD": 0.8956, "HYP": 0.7992, "minutes": 2.02}
+{"run": "III_seed1", "leads": "III", "seed": 1, "epoch": 30, "train_loss": 0.39332, "val_loss": 0.43654, "macro_auc": 0.7997, "NORM": 0.8405, "MI": 0.8378, "STTC": 0.7119, "CD": 0.8667, "HYP": 0.7415, "minutes": 2.03}
+{"run": "aVR_seed1", "leads": "aVR", "seed": 1, "epoch": 30, "train_loss": 0.33779, "val_loss": 0.3599, "macro_auc": 0.8723, "NORM": 0.9097, "MI": 0.8235, "STTC": 0.9062, "CD": 0.8786, "HYP": 0.8437, "minutes": 2.02}
+{"run": "aVL_seed1", "leads": "aVL", "seed": 1, "epoch": 30, "train_loss": 0.39112, "val_loss": 0.42852, "macro_auc": 0.815, "NORM": 0.863, "MI": 0.823, "STTC": 0.7948, "CD": 0.846, "HYP": 0.7482, "minutes": 2.02}
+{"run": "aVF_seed1", "leads": "aVF", "seed": 1, "epoch": 30, "train_loss": 0.36093, "val_loss": 0.40696, "macro_auc": 0.8354, "NORM": 0.8737, "MI": 0.8572, "STTC": 0.807, "CD": 0.8775, "HYP": 0.7613, "minutes": 2.02}
+{"run": "V1_seed1", "leads": "V1", "seed": 1, "epoch": 30, "train_loss": 0.39137, "val_loss": 0.4212, "macro_auc": 0.8174, "NORM": 0.8426, "MI": 0.81, "STTC": 0.7595, "CD": 0.8633, "HYP": 0.8116, "minutes": 2.03}
+{"run": "V2_seed1", "leads": "V2", "seed": 1, "epoch": 30, "train_loss": 0.38377, "val_loss": 0.42103, "macro_auc": 0.8099, "NORM": 0.8437, "MI": 0.8252, "STTC": 0.7886, "CD": 0.8447, "HYP": 0.7475, "minutes": 2.02}
+{"run": "V3_seed1", "leads": "V3", "seed": 1, "epoch": 30, "train_loss": 0.3717, "val_loss": 0.4058, "macro_auc": 0.826, "NORM": 0.8663, "MI": 0.8266, "STTC": 0.8418, "CD": 0.8297, "HYP": 0.7655, "minutes": 2.02}
+{"run": "V4_seed1", "leads": "V4", "seed": 1, "epoch": 30, "train_loss": 0.35617, "val_loss": 0.383, "macro_auc": 0.8518, "NORM": 0.8922, "MI": 0.8143, "STTC": 0.895, "CD": 0.8361, "HYP": 0.8215, "minutes": 2.02}
+{"run": "V5_seed1", "leads": "V5", "seed": 1, "epoch": 30, "train_loss": 0.33333, "val_loss": 0.35259, "macro_auc": 0.8778, "NORM": 0.9166, "MI": 0.8197, "STTC": 0.9172, "CD": 0.8616, "HYP": 0.8739, "minutes": 2.02}
+{"run": "V6_seed1", "leads": "V6", "seed": 1, "epoch": 30, "train_loss": 0.33059, "val_loss": 0.35529, "macro_auc": 0.8764, "NORM": 0.9134, "MI": 0.8225, "STTC": 0.9088, "CD": 0.8803, "HYP": 0.8574, "minutes": 2.02}
+{"run": "12leads_seed2", "leads": "12leads", "seed": 2, "epoch": 30, "train_loss": 0.17347, "val_loss": 0.32311, "macro_auc": 0.9258, "NORM": 0.9427, "MI": 0.9285, "STTC": 0.9228, "CD": 0.9342, "HYP": 0.9006, "minutes": 2.3}
+{"run": "6limb_seed2", "leads": "6limb", "seed": 2, "epoch": 30, "train_loss": 0.26278, "val_loss": 0.33268, "macro_auc": 0.9008, "NORM": 0.9318, "MI": 0.9005, "STTC": 0.9073, "CD": 0.9101, "HYP": 0.8545, "minutes": 2.17}
+{"run": "I_II_V2_seed2", "leads": "I_II_V2", "seed": 2, "epoch": 30, "train_loss": 0.20437, "val_loss": 0.33169, "macro_auc": 0.9111, "NORM": 0.9355, "MI": 0.9277, "STTC": 0.9157, "CD": 0.9238, "HYP": 0.8529, "minutes": 2.1}
+{"run": "I_II_V1_seed2", "leads": "I_II_V1", "seed": 2, "epoch": 30, "train_loss": 0.21564, "val_loss": 0.32944, "macro_auc": 0.9122, "NORM": 0.9339, "MI": 0.92, "STTC": 0.9103, "CD": 0.9358, "HYP": 0.8613, "minutes": 2.1}
+{"run": "I_II_seed2", "leads": "I_II", "seed": 2, "epoch": 30, "train_loss": 0.26584, "val_loss": 0.33309, "macro_auc": 0.9009, "NORM": 0.9315, "MI": 0.9, "STTC": 0.9081, "CD": 0.9122, "HYP": 0.8527, "minutes": 2.07}
+{"run": "I_seed2", "leads": "I", "seed": 2, "epoch": 30, "train_loss": 0.37048, "val_loss": 0.39661, "macro_auc": 0.8356, "NORM": 0.8869, "MI": 0.7986, "STTC": 0.8759, "CD": 0.8235, "HYP": 0.7932, "minutes": 2.02}
+{"run": "II_seed2", "leads": "II", "seed": 2, "epoch": 30, "train_loss": 0.33454, "val_loss": 0.36498, "macro_auc": 0.8672, "NORM": 0.9079, "MI": 0.8489, "STTC": 0.8788, "CD": 0.8996, "HYP": 0.8006, "minutes": 2.03}
+{"run": "III_seed2", "leads": "III", "seed": 2, "epoch": 30, "train_loss": 0.39537, "val_loss": 0.43546, "macro_auc": 0.7982, "NORM": 0.8379, "MI": 0.8378, "STTC": 0.7203, "CD": 0.8633, "HYP": 0.7319, "minutes": 2.02}
+{"run": "aVR_seed2", "leads": "aVR", "seed": 2, "epoch": 30, "train_loss": 0.33489, "val_loss": 0.36042, "macro_auc": 0.873, "NORM": 0.9083, "MI": 0.8235, "STTC": 0.9057, "CD": 0.883, "HYP": 0.8443, "minutes": 2.02}
+{"run": "aVL_seed2", "leads": "aVL", "seed": 2, "epoch": 30, "train_loss": 0.39185, "val_loss": 0.42925, "macro_auc": 0.8142, "NORM": 0.8633, "MI": 0.8235, "STTC": 0.7944, "CD": 0.8416, "HYP": 0.7484, "minutes": 2.02}
+{"run": "aVF_seed2", "leads": "aVF", "seed": 2, "epoch": 30, "train_loss": 0.35958, "val_loss": 0.40635, "macro_auc": 0.8347, "NORM": 0.8757, "MI": 0.8587, "STTC": 0.8012, "CD": 0.8704, "HYP": 0.7673, "minutes": 2.03}
+{"run": "V1_seed2", "leads": "V1", "seed": 2, "epoch": 30, "train_loss": 0.39037, "val_loss": 0.41991, "macro_auc": 0.8184, "NORM": 0.8416, "MI": 0.8085, "STTC": 0.7603, "CD": 0.8668, "HYP": 0.815, "minutes": 2.02}
+{"run": "V2_seed2", "leads": "V2", "seed": 2, "epoch": 30, "train_loss": 0.38184, "val_loss": 0.42027, "macro_auc": 0.8134, "NORM": 0.8441, "MI": 0.8284, "STTC": 0.7897, "CD": 0.85, "HYP": 0.7547, "minutes": 2.02}
+{"run": "V3_seed2", "leads": "V3", "seed": 2, "epoch": 30, "train_loss": 0.37408, "val_loss": 0.40512, "macro_auc": 0.8283, "NORM": 0.8688, "MI": 0.8273, "STTC": 0.843, "CD": 0.8291, "HYP": 0.7736, "minutes": 2.02}
+{"run": "V4_seed2", "leads": "V4", "seed": 2, "epoch": 30, "train_loss": 0.35666, "val_loss": 0.37904, "macro_auc": 0.8542, "NORM": 0.8944, "MI": 0.8147, "STTC": 0.8944, "CD": 0.8401, "HYP": 0.8275, "minutes": 2.02}
+{"run": "V5_seed2", "leads": "V5", "seed": 2, "epoch": 30, "train_loss": 0.3322, "val_loss": 0.35117, "macro_auc": 0.8792, "NORM": 0.9165, "MI": 0.8233, "STTC": 0.9179, "CD": 0.8643, "HYP": 0.8739, "minutes": 2.03}
+{"run": "V6_seed2", "leads": "V6", "seed": 2, "epoch": 30, "train_loss": 0.33279, "val_loss": 0.35619, "macro_auc": 0.8743, "NORM": 0.9109, "MI": 0.8192, "STTC": 0.9091, "CD": 0.8779, "HYP": 0.8543, "minutes": 2.03}
+{"run": "12leads_seed3", "leads": "12leads", "seed": 3, "epoch": 30, "train_loss": 0.1746, "val_loss": 0.32385, "macro_auc": 0.9253, "NORM": 0.9431, "MI": 0.9283, "STTC": 0.9244, "CD": 0.9297, "HYP": 0.9009, "minutes": 2.3}
+{"run": "6limb_seed3", "leads": "6limb", "seed": 3, "epoch": 30, "train_loss": 0.26843, "val_loss": 0.33215, "macro_auc": 0.9005, "NORM": 0.9297, "MI": 0.9001, "STTC": 0.9077, "CD": 0.9126, "HYP": 0.8526, "minutes": 2.19}
+{"run": "I_II_V2_seed3", "leads": "I_II_V2", "seed": 3, "epoch": 30, "train_loss": 0.21511, "val_loss": 0.32524, "macro_auc": 0.9124, "NORM": 0.937, "MI": 0.9263, "STTC": 0.9132, "CD": 0.9304, "HYP": 0.8552, "minutes": 2.1}
+{"run": "I_II_V1_seed3", "leads": "I_II_V1", "seed": 3, "epoch": 30, "train_loss": 0.22215, "val_loss": 0.32335, "macro_auc": 0.9134, "NORM": 0.9352, "MI": 0.9242, "STTC": 0.9127, "CD": 0.9379, "HYP": 0.8568, "minutes": 2.11}
+{"run": "I_II_seed3", "leads": "I_II", "seed": 3, "epoch": 30, "train_loss": 0.26687, "val_loss": 0.33177, "macro_auc": 0.9005, "NORM": 0.933, "MI": 0.8971, "STTC": 0.9092, "CD": 0.9114, "HYP": 0.8519, "minutes": 2.09}
+{"run": "I_seed3", "leads": "I", "seed": 3, "epoch": 30, "train_loss": 0.37415, "val_loss": 0.3945, "macro_auc": 0.8379, "NORM": 0.888, "MI": 0.8, "STTC": 0.8762, "CD": 0.8339, "HYP": 0.7917, "minutes": 2.03}
+{"run": "II_seed3", "leads": "II", "seed": 3, "epoch": 30, "train_loss": 0.33467, "val_loss": 0.36512, "macro_auc": 0.8677, "NORM": 0.9079, "MI": 0.8461, "STTC": 0.8818, "CD": 0.8993, "HYP": 0.8034, "minutes": 2.03}
+{"run": "III_seed3", "leads": "III", "seed": 3, "epoch": 30, "train_loss": 0.39479, "val_loss": 0.43614, "macro_auc": 0.7977, "NORM": 0.8428, "MI": 0.8401, "STTC": 0.7129, "CD": 0.8622, "HYP": 0.7304, "minutes": 2.03}
+{"run": "aVR_seed3", "leads": "aVR", "seed": 3, "epoch": 30, "train_loss": 0.33745, "val_loss": 0.36012, "macro_auc": 0.8718, "NORM": 0.9092, "MI": 0.8226, "STTC": 0.9068, "CD": 0.8795, "HYP": 0.8411, "minutes": 2.03}
+{"run": "aVL_seed3", "leads": "aVL", "seed": 3, "epoch": 30, "train_loss": 0.39413, "val_loss": 0.42793, "macro_auc": 0.8153, "NORM": 0.8619, "MI": 0.8307, "STTC": 0.7933, "CD": 0.844, "HYP": 0.7466, "minutes": 2.03}
+{"run": "aVF_seed3", "leads": "aVF", "seed": 3, "epoch": 30, "train_loss": 0.36014, "val_loss": 0.40665, "macro_auc": 0.8355, "NORM": 0.8751, "MI": 0.8581, "STTC": 0.8112, "CD": 0.8723, "HYP": 0.7607, "minutes": 2.03}
+{"run": "V1_seed3", "leads": "V1", "seed": 3, "epoch": 30, "train_loss": 0.39159, "val_loss": 0.42127, "macro_auc": 0.8163, "NORM": 0.8409, "MI": 0.8073, "STTC": 0.7574, "CD": 0.8654, "HYP": 0.8104, "minutes": 2.02}
+{"run": "V2_seed3", "leads": "V2", "seed": 3, "epoch": 30, "train_loss": 0.38589, "val_loss": 0.42193, "macro_auc": 0.8086, "NORM": 0.8402, "MI": 0.8195, "STTC": 0.7869, "CD": 0.8473, "HYP": 0.7492, "minutes": 2.03}
+{"run": "V3_seed3", "leads": "V3", "seed": 3, "epoch": 30, "train_loss": 0.37478, "val_loss": 0.40278, "macro_auc": 0.8288, "NORM": 0.8685, "MI": 0.8306, "STTC": 0.8437, "CD": 0.8337, "HYP": 0.7675, "minutes": 2.03}
+{"run": "V4_seed3", "leads": "V4", "seed": 3, "epoch": 30, "train_loss": 0.35827, "val_loss": 0.38078, "macro_auc": 0.854, "NORM": 0.8945, "MI": 0.8109, "STTC": 0.8932, "CD": 0.8408, "HYP": 0.8307, "minutes": 2.03}
+{"run": "V5_seed3", "leads": "V5", "seed": 3, "epoch": 30, "train_loss": 0.33368, "val_loss": 0.35083, "macro_auc": 0.8799, "NORM": 0.9164, "MI": 0.8211, "STTC": 0.9168, "CD": 0.8638, "HYP": 0.8813, "minutes": 2.03}
+{"run": "V6_seed3", "leads": "V6", "seed": 3, "epoch": 30, "train_loss": 0.3339, "val_loss": 0.3579, "macro_auc": 0.8735, "NORM": 0.9105, "MI": 0.8179, "STTC": 0.9095, "CD": 0.8801, "HYP": 0.8494, "minutes": 2.03}
+{"run": "12leads_seed4", "leads": "12leads", "seed": 4, "epoch": 30, "train_loss": 0.17434, "val_loss": 0.32414, "macro_auc": 0.9252, "NORM": 0.9406, "MI": 0.9275, "STTC": 0.9271, "CD": 0.9272, "HYP": 0.9035, "minutes": 2.31}
+{"run": "6limb_seed4", "leads": "6limb", "seed": 4, "epoch": 30, "train_loss": 0.26443, "val_loss": 0.33447, "macro_auc": 0.9003, "NORM": 0.9312, "MI": 0.8987, "STTC": 0.9056, "CD": 0.9102, "HYP": 0.8558, "minutes": 2.2}
+{"run": "I_II_V2_seed4", "leads": "I_II_V2", "seed": 4, "epoch": 30, "train_loss": 0.21494, "val_loss": 0.31932, "macro_auc": 0.9145, "NORM": 0.9381, "MI": 0.9307, "STTC": 0.9155, "CD": 0.9289, "HYP": 0.8594, "minutes": 2.11}
+{"run": "I_II_V1_seed4", "leads": "I_II_V1", "seed": 4, "epoch": 30, "train_loss": 0.22249, "val_loss": 0.32539, "macro_auc": 0.9127, "NORM": 0.9331, "MI": 0.9216, "STTC": 0.9113, "CD": 0.9352, "HYP": 0.8623, "minutes": 2.12}
+{"run": "I_II_seed4", "leads": "I_II", "seed": 4, "epoch": 30, "train_loss": 0.26775, "val_loss": 0.33045, "macro_auc": 0.9026, "NORM": 0.9325, "MI": 0.9013, "STTC": 0.908, "CD": 0.9145, "HYP": 0.8566, "minutes": 2.09}
+{"run": "I_seed4", "leads": "I", "seed": 4, "epoch": 30, "train_loss": 0.37195, "val_loss": 0.39748, "macro_auc": 0.8359, "NORM": 0.8854, "MI": 0.8016, "STTC": 0.8735, "CD": 0.8263, "HYP": 0.7924, "minutes": 2.03}
+{"run": "II_seed4", "leads": "II", "seed": 4, "epoch": 30, "train_loss": 0.33413, "val_loss": 0.36559, "macro_auc": 0.8678, "NORM": 0.9056, "MI": 0.8459, "STTC": 0.8808, "CD": 0.901, "HYP": 0.8057, "minutes": 2.03}
+{"run": "III_seed4", "leads": "III", "seed": 4, "epoch": 30, "train_loss": 0.39198, "val_loss": 0.43695, "macro_auc": 0.7987, "NORM": 0.8391, "MI": 0.8408, "STTC": 0.7109, "CD": 0.8637, "HYP": 0.7388, "minutes": 2.03}
+{"run": "aVR_seed4", "leads": "aVR", "seed": 4, "epoch": 30, "train_loss": 0.33598, "val_loss": 0.36045, "macro_auc": 0.8727, "NORM": 0.9084, "MI": 0.824, "STTC": 0.9063, "CD": 0.8796, "HYP": 0.8452, "minutes": 2.03}
+{"run": "aVL_seed4", "leads": "aVL", "seed": 4, "epoch": 30, "train_loss": 0.39166, "val_loss": 0.43219, "macro_auc": 0.8114, "NORM": 0.8588, "MI": 0.8219, "STTC": 0.7945, "CD": 0.8396, "HYP": 0.7425, "minutes": 2.04}
+{"run": "aVF_seed4", "leads": "aVF", "seed": 4, "epoch": 30, "train_loss": 0.3585, "val_loss": 0.40703, "macro_auc": 0.833, "NORM": 0.8748, "MI": 0.8549, "STTC": 0.8063, "CD": 0.8793, "HYP": 0.7497, "minutes": 2.03}
+{"run": "V1_seed4", "leads": "V1", "seed": 4, "epoch": 30, "train_loss": 0.38877, "val_loss": 0.42033, "macro_auc": 0.8179, "NORM": 0.8414, "MI": 0.8082, "STTC": 0.7633, "CD": 0.8649, "HYP": 0.812, "minutes": 2.04}
+{"run": "V2_seed4", "leads": "V2", "seed": 4, "epoch": 30, "train_loss": 0.3816, "val_loss": 0.42224, "macro_auc": 0.8093, "NORM": 0.8431, "MI": 0.8224, "STTC": 0.7862, "CD": 0.8498, "HYP": 0.7448, "minutes": 2.02}
+{"run": "V3_seed4", "leads": "V3", "seed": 4, "epoch": 30, "train_loss": 0.37167, "val_loss": 0.40272, "macro_auc": 0.8294, "NORM": 0.8682, "MI": 0.829, "STTC": 0.8438, "CD": 0.8331, "HYP": 0.7727, "minutes": 2.03}
+{"run": "V4_seed4", "leads": "V4", "seed": 4, "epoch": 30, "train_loss": 0.35569, "val_loss": 0.38155, "macro_auc": 0.8538, "NORM": 0.8935, "MI": 0.8124, "STTC": 0.8936, "CD": 0.8388, "HYP": 0.8308, "minutes": 2.04}
+{"run": "V5_seed4", "leads": "V5", "seed": 4, "epoch": 30, "train_loss": 0.33252, "val_loss": 0.35034, "macro_auc": 0.88, "NORM": 0.9164, "MI": 0.825, "STTC": 0.917, "CD": 0.865, "HYP": 0.8767, "minutes": 2.03}
+{"run": "V6_seed4", "leads": "V6", "seed": 4, "epoch": 30, "train_loss": 0.33155, "val_loss": 0.35672, "macro_auc": 0.8749, "NORM": 0.9111, "MI": 0.8202, "STTC": 0.9085, "CD": 0.8794, "HYP": 0.8552, "minutes": 2.05}
+{"run": "12leads_seed5", "leads": "12leads", "seed": 5, "epoch": 30, "train_loss": 0.17757, "val_loss": 0.31755, "macro_auc": 0.9269, "NORM": 0.9425, "MI": 0.9296, "STTC": 0.9239, "CD": 0.9324, "HYP": 0.9063, "minutes": 2.31}
+{"run": "6limb_seed5", "leads": "6limb", "seed": 5, "epoch": 30, "train_loss": 0.26596, "val_loss": 0.33303, "macro_auc": 0.8999, "NORM": 0.9323, "MI": 0.8985, "STTC": 0.9086, "CD": 0.9083, "HYP": 0.8518, "minutes": 2.19}
+{"run": "I_II_V2_seed5", "leads": "I_II_V2", "seed": 5, "epoch": 30, "train_loss": 0.21776, "val_loss": 0.31934, "macro_auc": 0.9153, "NORM": 0.9386, "MI": 0.9295, "STTC": 0.9154, "CD": 0.9305, "HYP": 0.8626, "minutes": 2.11}
+{"run": "I_II_V1_seed5", "leads": "I_II_V1", "seed": 5, "epoch": 30, "train_loss": 0.22347, "val_loss": 0.32447, "macro_auc": 0.9118, "NORM": 0.9341, "MI": 0.922, "STTC": 0.9129, "CD": 0.9363, "HYP": 0.8539, "minutes": 2.11}
+{"run": "I_II_seed5", "leads": "I_II", "seed": 5, "epoch": 30, "train_loss": 0.26534, "val_loss": 0.33059, "macro_auc": 0.9013, "NORM": 0.9335, "MI": 0.9016, "STTC": 0.9083, "CD": 0.9106, "HYP": 0.8527, "minutes": 2.08}
+{"run": "I_seed5", "leads": "I", "seed": 5, "epoch": 30, "train_loss": 0.3736, "val_loss": 0.39695, "macro_auc": 0.8353, "NORM": 0.886, "MI": 0.7992, "STTC": 0.8736, "CD": 0.8287, "HYP": 0.789, "minutes": 2.03}
+{"run": "II_seed5", "leads": "II", "seed": 5, "epoch": 30, "train_loss": 0.33229, "val_loss": 0.36456, "macro_auc": 0.8688, "NORM": 0.9081, "MI": 0.8459, "STTC": 0.8812, "CD": 0.9004, "HYP": 0.8081, "minutes": 2.02}
+{"run": "III_seed5", "leads": "III", "seed": 5, "epoch": 30, "train_loss": 0.39578, "val_loss": 0.43594, "macro_auc": 0.7975, "NORM": 0.8409, "MI": 0.8391, "STTC": 0.7177, "CD": 0.8631, "HYP": 0.7267, "minutes": 2.02}
+{"run": "aVR_seed5", "leads": "aVR", "seed": 5, "epoch": 30, "train_loss": 0.33436, "val_loss": 0.35941, "macro_auc": 0.874, "NORM": 0.9109, "MI": 0.8255, "STTC": 0.9061, "CD": 0.8802, "HYP": 0.8473, "minutes": 2.02}
+{"run": "aVL_seed5", "leads": "aVL", "seed": 5, "epoch": 30, "train_loss": 0.39264, "val_loss": 0.431, "macro_auc": 0.813, "NORM": 0.8624, "MI": 0.8246, "STTC": 0.7945, "CD": 0.8412, "HYP": 0.7422, "minutes": 2.02}
+{"run": "aVF_seed5", "leads": "aVF", "seed": 5, "epoch": 30, "train_loss": 0.35988, "val_loss": 0.4088, "macro_auc": 0.834, "NORM": 0.873, "MI": 0.8563, "STTC": 0.8045, "CD": 0.8726, "HYP": 0.7636, "minutes": 2.03}
+{"run": "V1_seed5", "leads": "V1", "seed": 5, "epoch": 30, "train_loss": 0.38984, "val_loss": 0.42135, "macro_auc": 0.8164, "NORM": 0.8403, "MI": 0.8103, "STTC": 0.76, "CD": 0.863, "HYP": 0.8084, "minutes": 2.02}
+{"run": "V2_seed5", "leads": "V2", "seed": 5, "epoch": 30, "train_loss": 0.38203, "val_loss": 0.42086, "macro_auc": 0.8128, "NORM": 0.8459, "MI": 0.8283, "STTC": 0.7871, "CD": 0.8509, "HYP": 0.7517, "minutes": 2.03}
+{"run": "V3_seed5", "leads": "V3", "seed": 5, "epoch": 30, "train_loss": 0.37352, "val_loss": 0.40448, "macro_auc": 0.8275, "NORM": 0.8681, "MI": 0.8297, "STTC": 0.8437, "CD": 0.8308, "HYP": 0.7653, "minutes": 2.03}
+{"run": "V4_seed5", "leads": "V4", "seed": 5, "epoch": 30, "train_loss": 0.35757, "val_loss": 0.38191, "macro_auc": 0.8527, "NORM": 0.8945, "MI": 0.8114, "STTC": 0.8931, "CD": 0.8362, "HYP": 0.8282, "minutes": 2.03}
+{"run": "V5_seed5", "leads": "V5", "seed": 5, "epoch": 30, "train_loss": 0.33349, "val_loss": 0.35041, "macro_auc": 0.8789, "NORM": 0.9183, "MI": 0.8224, "STTC": 0.9177, "CD": 0.8608, "HYP": 0.8755, "minutes": 2.03}
+{"run": "V6_seed5", "leads": "V6", "seed": 5, "epoch": 30, "train_loss": 0.33318, "val_loss": 0.3543, "macro_auc": 0.8775, "NORM": 0.914, "MI": 0.8213, "STTC": 0.9094, "CD": 0.8843, "HYP": 0.8584, "minutes": 2.03}
+ALL DONE
+shutting down

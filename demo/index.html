@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo Tugas Akhir: 12 lead dibandingkan 16 set lainnya</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="tracker">Demo Tugas Akhir <span>· PTB-XL fold 10 · ResNet satu dimensi</span></div>
+  <h1>Satu rekaman ECG, dua model: <b>12 lead</b> dibandingkan <b>satu dari 16 set lainnya</b></h1>
+  <div id="badge" class="badge checking">Memuat…</div>
+</header>
+<nav class="tabs">
+  <button data-tab="main" class="on">12 lead vs set lain</button>
+  <button data-tab="all">Semua 17 set</button>
+  <button data-tab="about">Tentang demo</button>
+</nav>
+<section class="controls">
+  <label>Rekaman <select id="rec"></select></label>
+  <label id="redwrap">Set <i>reduced-lead</i> atau <i>single-lead</i> <select id="red"></select></label>
+  <div id="casebox" class="casebox"></div>
+</section>
+<main>
+  <section id="tab-main" class="tab on">
+    <div class="sigpanel">
+      <div class="sighead">Sinyal 10 detik, 100 Hz <span class="legend"><i class="sw hero"></i>lead yang dipakai set terpilih <i class="sw grey"></i>lead lain (12 lead memakai semuanya)</span></div>
+      <div id="sig" class="siggrid"></div>
+    </div>
+    <div class="truth" id="truth"></div>
+    <div class="pair">
+      <div class="card" id="card12"></div>
+      <div class="card" id="cardR"></div>
+    </div>
+    <div id="checking" class="checking-veil">Memeriksa model… membandingkan 340 pasangan (20 rekaman × 17 set) dengan hasil tersimpan</div>
+  </section>
+  <section id="tab-all" class="tab">
+    <div class="truth" id="truth2"></div>
+    <table id="grid" class="grid"></table>
+    <p class="note">Angka = probabilitas dari model; sel berwarna = keputusan positif (probabilitas ≥ <i>threshold</i> dari <i>fold</i> 9). ✓/✗ = keputusan dibandingkan label sebenarnya.</p>
+  </section>
+  <section id="tab-about" class="tab about"></section>
+</main>
+<footer>
+  <div><b>Penelitian, bukan alat diagnosis.</b> Data: PTB-XL 1.0.3 (P. Wagner dkk., 2020), PhysioNet, CC BY 4.0.
+  Model: satu model per set (<i>seed</i> 1); angka di buku adalah rata-rata lima <i>seed</i>.
+  20 contoh rekaman dari 2.158 rekaman <i>fold</i> 10, dipilih dengan aturan tetap; contoh, bukan sampel yang mengulang angka buku.</div>
+  <div class="who">Ramandita Ahmad Saguna · Tugas Akhir · Institut Teknologi Sepuluh Nopember · 2026</div>
+</footer>
+<script src="data/data.js"></script>
+<script src="data/check_result.js" onerror="window.CHECK=null"></script>
+<script src="app.js"></script>
+</body>
+</html>

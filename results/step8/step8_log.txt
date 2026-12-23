@@ -1,0 +1,84 @@
+started
+files wanted 43600 verified 43600 failed 0 seconds 962
+models expected 85 missing 0
+patients shared: train-test 0 val-test 0 train-val 0
+fold 9 read (2146, 1000, 12) | fold 10 signals read: no
+repeat check 12leads_seed1 largest difference 0.00039136409759521484
+repeat check V2_seed3 largest difference 0.00021222233772277832
+repeat check V6_seed5 largest difference 0.00014647841453552246
+thresholds saved before fold 10 was read
+OPENING FOLD 10 2026-10-31 14:01:14 UTC
+fold 10 (2158, 1000, 12) patients 1877 positives {'NORM': 963, 'MI': 550, 'STTC': 521, 'CD': 496, 'HYP': 262}
+fold 10 predictions saved 85
+        macro_auc        
+             mean     std
+leads                    
+12leads    0.9217  0.0006
+6limb      0.8925  0.0008
+I_II_V2    0.9129  0.0020
+I_II_V1    0.9095  0.0011
+I_II       0.8926  0.0009
+I          0.8371  0.0009
+II         0.8550  0.0006
+III        0.7857  0.0020
+aVR        0.8633  0.0008
+aVL        0.8063  0.0019
+aVF        0.8215  0.0004
+V1         0.8183  0.0008
+V2         0.8101  0.0009
+V3         0.8232  0.0007
+V4         0.8450  0.0006
+V5         0.8632  0.0007
+V6         0.8665  0.0007
+bootstrap weights (10000, 2158)
+auc check [0.9215806980910433, 0.9211639442263261, 0.9268176892017609] [np.float64(0.9215806980910433), np.float64(0.921163944226326), np.float64(0.9268176892017608)]
+bootstrapped 12leads 29 seconds
+bootstrapped 6limb 57 seconds
+bootstrapped I_II_V2 86 seconds
+bootstrapped I_II_V1 115 seconds
+bootstrapped I_II 143 seconds
+bootstrapped I 172 seconds
+bootstrapped II 201 seconds
+bootstrapped III 230 seconds
+bootstrapped aVR 259 seconds
+bootstrapped aVL 288 seconds
+bootstrapped aVF 317 seconds
+bootstrapped V1 345 seconds
+bootstrapped V2 374 seconds
+bootstrapped V3 403 seconds
+bootstrapped V4 431 seconds
+bootstrapped V5 460 seconds
+bootstrapped V6 489 seconds
+      leads metric  diff_mean  ci9969_low  ci9969_high  excludes_zero
+0     6limb  macro    -0.0292     -0.0386      -0.0200           True
+6   I_II_V2  macro    -0.0088     -0.0152      -0.0025           True
+12  I_II_V1  macro    -0.0122     -0.0196      -0.0052           True
+18     I_II  macro    -0.0291     -0.0384      -0.0200           True
+24        I  macro    -0.0846     -0.0990      -0.0713           True
+30       II  macro    -0.0666     -0.0802      -0.0541           True
+36      III  macro    -0.1359     -0.1546      -0.1171           True
+42      aVR  macro    -0.0583     -0.0709      -0.0467           True
+48      aVL  macro    -0.1154     -0.1320      -0.1006           True
+54      aVF  macro    -0.1001     -0.1178      -0.0832           True
+60       V1  macro    -0.1034     -0.1195      -0.0877           True
+66       V2  macro    -0.1115     -0.1296      -0.0949           True
+72       V3  macro    -0.0984     -0.1141      -0.0826           True
+78       V4  macro    -0.0766     -0.0903      -0.0632           True
+84       V5  macro    -0.0585     -0.0708      -0.0466           True
+90       V6  macro    -0.0551     -0.0672      -0.0436           True
+records IMI 327 AMI 306 NORM only 963
+   lead  IMI_vs_NORM  AMI_vs_NORM
+0     I       0.8619       0.9357
+1    II       0.9333       0.8999
+2   III       0.9261       0.8332
+3   aVR       0.8954       0.9365
+4   aVL       0.8788       0.8888
+5   aVF       0.9475       0.8462
+6    V1       0.8284       0.9269
+7    V2       0.7951       0.9605
+8    V3       0.8460       0.9512
+9    V4       0.8757       0.9287
+10   V5       0.8883       0.9353
+11   V6       0.8910       0.9377
+ALL DONE
+shutting down

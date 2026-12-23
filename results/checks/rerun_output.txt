@@ -1,0 +1,48 @@
+Re-run check, 15 Nov 2026 (about 18:08-18:30 WIB), Google Colab Pro, personal account, L4 GPU, blank runtime.
+Notebook: colab/rerun_seed1.ipynb (md5 f485509c90f0c858c35aa07645f7c27b), opened from My Drive/ECG-Thesis-v2/rerun/, "Run all".
+Output copied from the Colab page as printed (the notebook could not auto-save back to Drive: "file updated remotely";
+the run itself was not affected and saves nothing by design). Decision rule set before the run (15 Nov 2026):
+saved 0.9232; the claim holds inside 0.9192-0.9272; a result outside is investigated, not rerun.
+
+started
+files wanted 43600 verified 43600 failed 0 seconds 978
+tensorflow 2.21.0 gpu [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+folds 1-9 records 19601 with no diagnostic statement 371
+loaded (19230, 1000, 12) seconds 49 | lead order checked on every record | fold 10 loaded: no
+train 17084 val 2146 positives in train {'NORM': 7596, 'MI': 4379, 'STTC': 4186, 'CD': 3907, 'HYP': 2119}
+global mean -0.000825253373477608 global sd 0.2322225719690323
+saved in step 7: mu -0.000825254712253809 sd 0.23222270607948303 (results/config.json)
+parameters on 12 leads 560901 on 1 lead 556677
+epoch 1 macro-AUC fold 9 0.7707 | minutes 1.04
+epoch 2 macro-AUC fold 9 0.8552 | minutes 1.1
+epoch 3 macro-AUC fold 9 0.8784 | minutes 1.15
+epoch 4 macro-AUC fold 9 0.8893 | minutes 1.21
+epoch 5 macro-AUC fold 9 0.893 | minutes 1.27
+epoch 6 macro-AUC fold 9 0.8955 | minutes 1.32
+epoch 7 macro-AUC fold 9 0.9004 | minutes 1.38
+epoch 8 macro-AUC fold 9 0.9006 | minutes 1.44
+epoch 9 macro-AUC fold 9 0.905 | minutes 1.5
+epoch 10 macro-AUC fold 9 0.9103 | minutes 1.55
+epoch 11 macro-AUC fold 9 0.9073 | minutes 1.61
+epoch 12 macro-AUC fold 9 0.913 | minutes 1.67
+epoch 13 macro-AUC fold 9 0.9137 | minutes 1.73
+epoch 14 macro-AUC fold 9 0.9139 | minutes 1.78
+epoch 15 macro-AUC fold 9 0.9161 | minutes 1.84
+epoch 16 macro-AUC fold 9 0.9192 | minutes 1.9
+epoch 17 macro-AUC fold 9 0.916 | minutes 1.96
+epoch 18 macro-AUC fold 9 0.919 | minutes 2.02
+epoch 19 macro-AUC fold 9 0.9217 | minutes 2.07
+epoch 20 macro-AUC fold 9 0.9198 | minutes 2.13
+epoch 21 macro-AUC fold 9 0.9218 | minutes 2.19
+epoch 22 macro-AUC fold 9 0.9217 | minutes 2.25
+epoch 23 macro-AUC fold 9 0.921 | minutes 2.31
+epoch 24 macro-AUC fold 9 0.9215 | minutes 2.36
+epoch 25 macro-AUC fold 9 0.9233 | minutes 2.42
+epoch 26 macro-AUC fold 9 0.9233 | minutes 2.48
+epoch 27 macro-AUC fold 9 0.9252 | minutes 2.54
+epoch 28 macro-AUC fold 9 0.9256 | minutes 2.59
+epoch 29 macro-AUC fold 9 0.9243 | minutes 2.65
+epoch 30 macro-AUC fold 9 0.9244 | minutes 2.71
+RESULT 12leads seed 1, fold 9, epoch 30: macro-AUC 0.9244 | per class {'NORM': 0.9409, 'MI': 0.9297, 'STTC': 0.921, 'CD': 0.93, 'HYP': 0.9004}
+saved value 0.9232, band 0.9192-0.9272 -> INSIDE
+fold 10 loaded: no (removed by df[df.strat_fold <= 9] before any signal was read)

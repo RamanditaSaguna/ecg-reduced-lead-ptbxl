@@ -1,0 +1,33 @@
+started
+files wanted 43600 verified 43600 failed 0 seconds 953
+tensorflow 2.21.0 gpu [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+folds 1-9 records 19601 with no diagnostic statement 371
+loaded (19230, 1000, 12) seconds 49 | fold 10 loaded: no
+train 17084 val 2146 positives in train {'NORM': 7596, 'MI': 4379, 'STTC': 4186, 'CD': 3907, 'HYP': 2119}
+height alone, AUC on fold 9 NORM 0.3979
+height alone, AUC on fold 9 MI 0.507
+height alone, AUC on fold 9 STTC 0.5649
+height alone, AUC on fold 9 CD 0.6314
+height alone, AUC on fold 9 HYP 0.7942
+global mean -0.000825254712253809 global sd 0.23222270607948303
+parameters: pilot 248037 final 560901
+runs 17 already finished 0
+{"run": "pilot_shuffled_1", "epoch": 8, "macro_auc": 0.532, "NORM": 0.5099, "MI": 0.5361, "STTC": 0.5017, "CD": 0.4848, "HYP": 0.6273, "corr_pHYP_height": 0.539, "minutes": 0.86}
+{"run": "pilot_shuffled_2", "epoch": 8, "macro_auc": 0.5662, "NORM": 0.6162, "MI": 0.4651, "STTC": 0.598, "CD": 0.565, "HYP": 0.5867, "corr_pHYP_height": 0.0143, "minutes": 0.51}
+{"run": "pilot_shuffled_3", "epoch": 8, "macro_auc": 0.4585, "NORM": 0.4634, "MI": 0.503, "STTC": 0.3766, "CD": 0.5898, "HYP": 0.3595, "corr_pHYP_height": -0.4151, "minutes": 0.52}
+{"run": "pilot_shuffled_4", "epoch": 8, "macro_auc": 0.5653, "NORM": 0.5054, "MI": 0.6235, "STTC": 0.57, "CD": 0.5953, "HYP": 0.5323, "corr_pHYP_height": 0.1492, "minutes": 0.52}
+{"run": "pilot_shuffled_5", "epoch": 8, "macro_auc": 0.4717, "NORM": 0.4538, "MI": 0.4988, "STTC": 0.4654, "CD": 0.4608, "HYP": 0.4795, "corr_pHYP_height": -0.1126, "minutes": 0.52}
+{"run": "pilot_shuffled_6", "epoch": 8, "macro_auc": 0.5392, "NORM": 0.5647, "MI": 0.5448, "STTC": 0.5216, "CD": 0.4524, "HYP": 0.6125, "corr_pHYP_height": 0.4048, "minutes": 0.51}
+{"run": "pilot_shuffled_7", "epoch": 8, "macro_auc": 0.4513, "NORM": 0.3883, "MI": 0.469, "STTC": 0.5432, "CD": 0.4646, "HYP": 0.3915, "corr_pHYP_height": -0.207, "minutes": 0.52}
+{"run": "pilot_shuffled_8", "epoch": 8, "macro_auc": 0.5129, "NORM": 0.5948, "MI": 0.5679, "STTC": 0.4763, "CD": 0.441, "HYP": 0.4846, "corr_pHYP_height": -0.2474, "minutes": 0.51}
+{"run": "final_real_win250_global", "epoch": 30, "macro_auc": 0.9233, "NORM": 0.9413, "MI": 0.9258, "STTC": 0.92, "CD": 0.9275, "HYP": 0.9019, "corr_pHYP_height": 0.5159, "minutes": 2.61}
+{"run": "final_real_win1000_global", "epoch": 30, "macro_auc": 0.9155, "NORM": 0.9384, "MI": 0.9176, "STTC": 0.9109, "CD": 0.9256, "HYP": 0.8851, "corr_pHYP_height": 0.4261, "minutes": 5.71}
+{"run": "final_real_win250_record", "epoch": 30, "macro_auc": 0.9031, "NORM": 0.9322, "MI": 0.9186, "STTC": 0.9169, "CD": 0.9278, "HYP": 0.8201, "corr_pHYP_height": 0.3816, "minutes": 2.25}
+{"run": "final_shuffled_global_1", "epoch": 30, "macro_auc": 0.4813, "NORM": 0.5096, "MI": 0.5112, "STTC": 0.4953, "CD": 0.4334, "HYP": 0.4572, "corr_pHYP_height": 0.2061, "minutes": 2.25}
+{"run": "final_shuffled_global_2", "epoch": 30, "macro_auc": 0.5266, "NORM": 0.5145, "MI": 0.5074, "STTC": 0.5316, "CD": 0.5926, "HYP": 0.487, "corr_pHYP_height": 0.1232, "minutes": 2.23}
+{"run": "final_shuffled_global_3", "epoch": 30, "macro_auc": 0.5488, "NORM": 0.508, "MI": 0.5567, "STTC": 0.5316, "CD": 0.5748, "HYP": 0.5729, "corr_pHYP_height": 0.235, "minutes": 2.24}
+{"run": "final_shuffled_record_1", "epoch": 30, "macro_auc": 0.5193, "NORM": 0.5604, "MI": 0.5467, "STTC": 0.5462, "CD": 0.4507, "HYP": 0.4925, "corr_pHYP_height": 0.1471, "minutes": 2.23}
+{"run": "final_shuffled_record_2", "epoch": 30, "macro_auc": 0.4944, "NORM": 0.4611, "MI": 0.4818, "STTC": 0.5268, "CD": 0.5182, "HYP": 0.4842, "corr_pHYP_height": -0.0741, "minutes": 2.23}
+{"run": "final_shuffled_record_3", "epoch": 30, "macro_auc": 0.4986, "NORM": 0.5107, "MI": 0.4887, "STTC": 0.4941, "CD": 0.5359, "HYP": 0.4638, "corr_pHYP_height": 0.0695, "minutes": 2.25}
+ALL DONE
+shutting down

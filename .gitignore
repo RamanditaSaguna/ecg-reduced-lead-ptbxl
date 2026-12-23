@@ -1,0 +1,18 @@
+# PTB-XL data is downloaded by the notebooks, never committed
+ptb-xl*/
+/records100/
+/records500/
+*.dat
+*.hea
+# ...except the 20 public PTB-XL records the demo uses (CC BY 4.0, checked against PhysioNet's SHA256SUMS.txt)
+!/demo/records/records100/**/*.dat
+!/demo/records/records100/**/*.hea
+# model weights are too large for the repository (see README)
+*.keras
+*.h5
+# Python and notebook clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
